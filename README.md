@@ -1,6 +1,6 @@
 # COARE Holdings — Equity Management System v2
 
-Confidential internal tool. Password: `coare2026`
+Confidential internal tool. Set `VITE_ACCESS_CODE` in Vercel environment variables.
 
 ## What's in this app
 
@@ -40,8 +40,7 @@ vercel
 
 ## Change access code
 
-In `src/App.tsx` find: `const PASS='coare2026'`
-Change the value, then `npm run build` and redeploy.
+Set `VITE_ACCESS_CODE` as an environment variable in Vercel (or in a local `.env` file), then redeploy.
 
 ## Data storage
 

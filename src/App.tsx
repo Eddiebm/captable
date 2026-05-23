@@ -275,7 +275,8 @@ export default function App(){
   const[audit,setAudit]=useState<AuditEntry[]>(()=>load('audit',[{id:'a1',date:'2026-03-26',action:'INITIALIZED',entity:'COARE Holdings',details:'Cap table initialized. 10 holders, 9,050,000 FD.',performedBy:'System'}]))
   const[authed,setAuthed]=useState(()=>sessionStorage.getItem('coare_auth')==='1')
   const[pw,setPw]=useState('');const[pwErr,setPwErr]=useState(false)
-  const PASS='coare2026'
+  const PASS=import.meta.env.VITE_ACCESS_CODE||''
+  if(!PASS) throw new Error('VITE_ACCESS_CODE is required')
 
   useEffect(()=>{save('holders',holders)},[holders])
   useEffect(()=>{save('certs',certs)},[certs])

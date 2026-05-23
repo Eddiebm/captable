@@ -1,0 +1,21 @@
+{
+  "repo": "captable",
+  "run_at": "2026-05-23 07:06",
+  "stack": [
+    "Next.js",
+    "React"
+  ],
+  "env_vars_found": [],
+  "secret_warnings_count": 1,
+  "leak_findings": [
+    {
+      "severity": "HIGH",
+      "category": "gitignore-gap",
+      "description": ".gitignore exists but does not exclude .env files",
+      "location": ".gitignore",
+      "fix": "echo \"\\n.env\\n.env.*\\n!.env.example\\n!.env.sample\" >> .gitignore"
+    }
+  ],
+  "files_scanned": 63,
+  "cost_usd": 0.2318
+}
